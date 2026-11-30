@@ -462,7 +462,7 @@ dialog#om::backdrop{background:rgba(8,9,10,.72);backdrop-filter:blur(2px)}
       </div>
       <div class="chart">
         <div class="chart-img">
-          <img src="img/group-structure.jpg" alt="Red Rock Holdings group structure: Investments, Capital, Lending, Title, Consulting, Goyal &amp; DeCoster, Construction (GC), Architect / Design and Insurance, with the Humanitarian Alliance, World of Grace and the Human Potential Foundation" width="2400" height="1350" loading="lazy">
+          <img src="img/group-structure.jpg" alt="Red Rock Holdings group structure: Investments, Capital, Lending, Title, Consulting, Goyal &amp; DeCoster, Insurance, Construction (GC) and Architect / Design, with the Humanitarian Alliance, World of Grace and the Human Potential Foundation" width="2400" height="1350" loading="lazy">
           <div class="hots" id="hots"></div>
         </div>
         <div class="cochips" id="chips" aria-label="Companies"></div>
@@ -578,6 +578,7 @@ dialog#om::backdrop{background:rgba(8,9,10,.72);backdrop-filter:blur(2px)}
       <a href="https://redrockholdingsusa.com" target="_blank" rel="noopener">Red Rock Holdings</a>
       <a href="https://www.goyaldecoster.com" target="_blank" rel="noopener">Goyal &amp; DeCoster</a>
       <a href="https://redrocklendingusa.com" target="_blank" rel="noopener">Red Rock Lending</a>
+      <a href="https://redrockconsultingusa.com" target="_blank" rel="noopener">Red Rock Consulting</a>
     </div>
     <p>Red Rock Capital is a brand of the Red Rock Holdings group of affiliated companies. This website is for general information only. Nothing on it is an offer to sell, or a solicitation of an offer to buy, any security or interest in any entity or project. Any participation is offered only to qualified parties, through definitive documents, after a signed non-disclosure agreement. Project descriptions are preliminary and may change. Real estate brokerage in Florida is provided by Goyal &amp; DeCoster Realty (CQ1069946); brokerage in other states is provided through brokers licensed there.</p>
     <p>© 2026 Red Rock Capital · Red Rock Holdings. All rights reserved.</p>
@@ -872,11 +873,11 @@ dialog#om::backdrop{background:rgba(8,9,10,.72);backdrop-filter:blur(2px)}
       {id:"capital",t:"Red Rock Capital (this site)",href:"#projects",live:true,here:true},
       {id:"lending",t:"Red Rock Lending",href:"https://redrocklendingusa.com",live:true,ext:true},
       {id:"title",t:"Red Rock Title",href:H+"/#group",live:false},
-      {id:"consulting",t:"Red Rock Consulting",href:H+"/#group",live:true},
+      {id:"consulting",t:"Red Rock Consulting",href:"https://redrockconsultingusa.com",live:true,ext:true},
       {id:"gdc",t:"Goyal & DeCoster",href:"https://www.goyaldecoster.com",live:true,ext:true},
+      {id:"insurance",t:"Red Rock Insurance",href:H+"/#group",live:false},
       {id:"construction",t:"Red Rock Construction (GC)",href:H+"/#group",live:false},
-      {id:"architecture",t:"Red Rock Architect / Design",href:H+"/#group",live:false},
-      {id:"insurance",t:"Red Rock Insurance",href:H+"/#group",live:false}];
+      {id:"architecture",t:"Red Rock Architect / Design",href:H+"/#group",live:true}];
     var hots=document.getElementById("hots"),chips=document.getElementById("chips");if(!hots)return;
     function link(c,x,y,w,h){var a=document.createElement("a");a.className="hot"+(c.here?" here":"");a.href=c.href;a.title=c.t;a.setAttribute("aria-label",c.t);
       if(!c.here){a.target="_blank";a.rel="noopener"}
