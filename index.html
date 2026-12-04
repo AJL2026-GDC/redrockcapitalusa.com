@@ -598,10 +598,10 @@ dialog#om::backdrop{background:rgba(8,9,10,.72);backdrop-filter:blur(2px)}
     active:[
       {id:"swiss-nova",img:"img/tx-swiss-nova-district.jpg",name:"Swiss Nova District",mkt:"Corpus Christi, Texas",live:true,stage:"In design",
        about:"A mixed-use district on South Padre Island Drive: residential, hotel, retail and structured parking.",
-       asset:"Mixed-use",seed:3},
+       asset:"Mixed-use",om:"docs/swiss-nova-district-development-overview.pdf",seed:3},
       {id:"royse-city",img:"img/tx-royse-city.jpg",name:"Royse City 55 Acres",mkt:"Royse City, Texas · I-30 corridor",live:true,stage:"In planning",
        about:"55 acres on the I-30 corridor east of Dallas, planned for residential and hospitality uses.",
-       asset:"Land · mixed residential",seed:7}
+       asset:"Land · mixed residential",om:"docs/royse-city-i-30-gateway-mixed-use-pd-om.pdf",seed:7}
     ],
     open:[
       {id:"brian-paul",img:"img/po-brian-paul-hotel.jpg",name:"The Brian Paul Hotel",mkt:"Brentwood / Nashville, Tennessee",live:true,stage:"Under evaluation",
@@ -684,19 +684,19 @@ dialog#om::backdrop{background:rgba(8,9,10,.72);backdrop-filter:blur(2px)}
     texas:[
       {id:"dallas-hill",img:"img/tx-dallas-hill.jpg",name:"Dallas Hill Villas",mkt:"Dallas, Texas · I-20 / I-45",live:true,ev:true,stage:"Under evaluation",
        about:"A wooded, elevated tract at the I-20 and I-45 interchange with a luxury estate-lot concept plan and survey already prepared.",
-       asset:"Land · residential development",seed:31},
+       asset:"Land · residential development",om:"docs/dallas-hill-villas-rrc.pdf",seed:31},
       {id:"arlington-senior",img:"img/tx-arlington-senior.jpg",name:"Arlington Senior Living",mkt:"Arlington, Texas",live:true,ev:true,stage:"Under evaluation",
        about:"An existing three-story building with a completed plan for independent living suites under its current zoning.",
-       asset:"Building · senior living conversion",seed:37},
+       asset:"Building · senior living conversion",om:"docs/arlington-senior-living-rrc.pdf",seed:37},
       {id:"lakewood-villas",img:"img/tx-lakewood-villas.jpg",name:"Lakewood Village Villas",mkt:"Lakewood Village, Texas · Lewisville Lake",live:true,ev:true,stage:"Under evaluation",
        about:"Wooded single-family land in a lakeside Denton County town with a villa concept plan, survey and drainage study prepared.",
-       asset:"Land · residential development",seed:41},
+       asset:"Land · residential development",om:"docs/lakewood-village-villas-rrc.pdf",seed:41},
       {id:"swiss-nova-lake",img:"img/tx-swiss-nova-lake.jpg",name:"Swiss Nova Lake",mkt:"Gun Barrel City, Texas · Cedar Creek Lake",live:true,ev:true,stage:"Under evaluation",
        about:"A single-family community concept with a daycare site near Cedar Creek Lake, with the architect's package conveying.",
-       asset:"Land · residential development",seed:43},
+       asset:"Land · residential development",om:"docs/swiss-nova-lake-rrc.pdf",seed:43},
       {id:"eldorado-pad",img:"img/tx-eldorado-pad.jpg",name:"Eldorado Retail Pad",mkt:"Lakewood Village, Texas",live:true,ev:true,stage:"Under evaluation",
        about:"A commercial pad on W Eldorado Pkwy planned for a single-story multi-tenant retail building, as a build-to-suit.",
-       asset:"Retail pad · build-to-suit",seed:47}
+       asset:"Retail pad · build-to-suit",om:"docs/eldorado-retail-pad-rrc.pdf",seed:47}
     ]
   };
   function esc(s){return String(s).replace(/[&<>"]/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]})}
@@ -826,7 +826,7 @@ dialog#om::backdrop{background:rgba(8,9,10,.72);backdrop-filter:blur(2px)}
     h+='<div class="om-svc"><p class="om-h">What the group can provide</p><ul><li>Financing and loan options through Red Rock Lending</li><li>Brokerage, sales and leasing through Goyal &amp; DeCoster</li><li>Consulting, underwriting and project oversight</li><li>Development and project management with partners</li></ul>';
     h+='<div class="logos"><span class="lg rrc">'+(brandLogo?brandLogo.outerHTML:'')+'</span><a class="lg" href="https://goyaldecoster.com" target="_blank" rel="noopener"><img src="img/logo-goyal-decoster.png" alt="Goyal &amp; DeCoster"></a><a class="lg" href="https://redrocklendingusa.com" target="_blank" rel="noopener"><img src="img/logo-red-rock-lending.png" alt="Red Rock Lending"></a>'+(s.tx?'<span class="lg"><img src="img/logo-capstone.png" alt="">Capstone Commercial Real Estate Group</span>':'')+'</div>';
     if(s.tx)h+='<div class="om-tx"><img src="img/logo-capstone.png" alt=""><span>This Texas property is listed for sale by Capstone Commercial Real Estate Group, Dallas. Red Rock Capital works in partnership with Capstone Commercial in Texas; it is not the listing broker and does not control the property. Real estate brokerage in Texas is provided through brokers licensed there.</span></div>';
-    h+='</div><div class="om-foot"><a class="btn" href="#request" data-p="'+d.id+'" data-i="dd" data-close>Request due diligence for more information</a><a class="btn ghost" href="#request" data-p="'+d.id+'" data-i="meet" data-close>Meet with the owners</a><span class="sp"></span><button class="btn ghost small" type="button" id="om-print-btn">Print / save PDF</button></div>';
+    h+='</div><div class="om-foot">'+(d.om?'<a class="btn" href="'+d.om+'" target="_blank" rel="noopener">Full offering memorandum</a>':'')+'<a class="btn" href="#request" data-p="'+d.id+'" data-i="dd" data-close>Request due diligence for more information</a><a class="btn ghost" href="#request" data-p="'+d.id+'" data-i="meet" data-close>Meet with the owners</a><span class="sp"></span><button class="btn ghost small" type="button" id="om-print-btn">Print / save PDF</button></div>';
     h+='<p class="om-legal">Not an offer to sell, or a solicitation of an offer to buy, any security or interest in any project. Participation, if any, is offered only to qualified parties through definitive documents after a signed non-disclosure agreement. Descriptions and figures are preliminary and may change. Confidential · Not for distribution.</p>';
     h+='<p class="om-print">Red Rock Capital · redrockcapitalusa.com · '+esc(d.name)+' · '+new Date().toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"})+'</p>';
     omBody.innerHTML=h;
