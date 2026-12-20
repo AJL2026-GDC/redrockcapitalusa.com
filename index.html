@@ -897,7 +897,7 @@ dialog#om::backdrop{background:rgba(8,9,10,.72);backdrop-filter:blur(2px)}
       k.textContent=c.id==="gdc"?"Goyal & DeCoster":c.t.replace("Red Rock ","").replace(" (this site)","");chips.appendChild(k);});
     link({id:"ha",t:"The Humanitarian Alliance",href:H},86,552,382,96);
     link({id:"wog",t:"World of Grace",href:H},483,552,348,96);
-    link({id:"hpf",t:"Human Potential Foundation",href:H},846,552,348,96);
+    link({id:"hpf",t:"Human Potential Foundation",href:"https://humanpotentialfoundation.org"},846,552,348,96);
   })();
   var hero=document.getElementById("plat");plat(hero,5,true);
   var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){plat(hero,5,true);box.querySelectorAll("canvas").forEach(function(c){plat(c,+c.dataset.seed,false)})},150)});
