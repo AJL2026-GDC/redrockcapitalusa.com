@@ -1,17 +1,17 @@
 {
   "source": "Freddie Mac Primary Mortgage Market Survey (PMMS)",
   "source_url": "https://www.freddiemac.com/pmms",
-  "week": "2026-12-17",
+  "week": "2026-12-24",
   "rates": [
     {
       "term": "30-year fixed",
-      "rate": 7.15,
-      "prior": 7.23
+      "rate": 7.21,
+      "prior": 7.15
     },
     {
       "term": "15-year fixed",
-      "rate": 6.55,
-      "prior": 6.51
+      "rate": 6.59,
+      "prior": 6.55
     }
   ]
 }
